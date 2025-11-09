@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Sample Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-gray-800 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-purple-400">MyWebsite</h1>
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#" class="text-gray-300 hover:text-purple-400">Home</a></li>
+        <li><a href="#" class="text-gray-300 hover:text-purple-400">About</a></li>
+        <li><a href="#" class="text-gray-300 hover:text-purple-400">Services</a></li>
+        <li><a href="#" class="text-gray-300 hover:text-purple-400">Contact</a></li>
+      </ul>
+      <button class="md:hidden text-gray-300 text-2xl">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-purple-700 text-white text-center py-24">
+    <h1 class="text-5xl font-bold">Welcome to My Tailwind Website</h1>
+    <p class="mt-4 text-xl">Build fast and responsive websites easily.</p>
+    <button class="mt-6 bg-white text-purple-600 px-6 py-3 font-semibold rounded-md hover:bg-gray-200">
+      Get Started
+    </button>
+  </section>
+
+  <!-- About Section -->
+  <section class="max-w-6xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold text-center">About Us</h2>
+    <p class="mt-4 text-center text-gray-300 max-w-3xl mx-auto">
+      We provide modern and responsive web design solutions using Tailwind CSS.
+      This sample layout is clean, simple, and perfect for beginners to explore.
+    </p>
+
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-gray-800 p-6 shadow-lg rounded-lg text-center">
+        <h3 class="text-xl font-bold">Fast</h3>
+        <p class="mt-2 text-gray-400">Tailwind makes development faster with utility-first classes.</p>
+      </div>
+      <div class="bg-gray-800 p-6 shadow-lg rounded-lg text-center">
+        <h3 class="text-xl font-bold">Responsive</h3>
+        <p class="mt-2 text-gray-400">Everything scales perfectly on any device.</p>
+      </div>
+      <div class="bg-gray-800 p-6 shadow-lg rounded-lg text-center">
+        <h3 class="text-xl font-bold">Customizable</h3>
+        <p class="mt-2 text-gray-400">Easily customize colors, spacing, and typography.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6">
+    <p>&copy; 2025 MyWebsite. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
